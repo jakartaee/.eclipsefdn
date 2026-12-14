@@ -1072,7 +1072,10 @@ orgs.newOrg('ee4j.jakartaee-platform', 'jakartaee') {
         orgs.newEnvironment('github-pages'),
       ],
     },
-    orgs.newRepo('jsonb-api') {
+    orgs.newRepo('jsonb') {
+      aliases: [
+        "jsonb-api",
+      ],
       allow_merge_commit: true,
       allow_update_branch: false,
       default_branch: "main",
@@ -1121,7 +1124,10 @@ orgs.newOrg('ee4j.jakartaee-platform', 'jakartaee') {
         orgs.newEnvironment('github-pages'),
       ],
     },
-    orgs.newRepo('jsonp-api') {
+    orgs.newRepo('jsonp') {
+      aliases: [
+        "jsonp-api",
+      ],
       allow_merge_commit: true,
       allow_update_branch: false,
       default_branch: "main",
